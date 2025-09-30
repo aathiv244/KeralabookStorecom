@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-30T22:12:02 IST" name="Suite" finished-at="2025-09-30T22:13:31 IST" duration-ms="88802">
+    <groups>
+    </groups>
+    <test started-at="2025-09-30T22:12:02 IST" name="Test" finished-at="2025-09-30T22:13:31 IST" duration-ms="88802">
+      <class name="testpkg.LoginTest">
+        <test-method is-config="true" signature="setUP()[pri:0, instance:testpkg.LoginTest@233795b6]" started-at="2025-09-30T22:12:02 IST" name="setUP" finished-at="2025-09-30T22:12:11 IST" duration-ms="9205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUP -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.LoginTest@233795b6]" started-at="2025-09-30T22:12:11 IST" name="method" finished-at="2025-09-30T22:12:12 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:testpkg.LoginTest@233795b6]" started-at="2025-09-30T22:12:12 IST" name="beforeMethod" finished-at="2025-09-30T22:12:12 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyLoginWithValidCredentials()[pri:0, instance:testpkg.LoginTest@233795b6]" started-at="2025-09-30T22:12:12 IST" name="verifyLoginWithValidCredentials" finished-at="2025-09-30T22:12:20 IST" duration-ms="8914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentials -->
+      </class> <!-- testpkg.LoginTest -->
+      <class name="testpkg.AddTocartTest">
+        <test-method signature="ViewCart()[pri:0, instance:testpkg.AddTocartTest@1ce24091]" started-at="2025-09-30T22:12:40 IST" name="ViewCart" finished-at="2025-09-30T22:13:06 IST" duration-ms="26884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ViewCart -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.AddTocartTest@1ce24091]" started-at="2025-09-30T22:12:40 IST" name="method" finished-at="2025-09-30T22:12:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+      </class> <!-- testpkg.AddTocartTest -->
+      <class name="testpkg.LogoutTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.LogoutTest@7a8c8dcf]" started-at="2025-09-30T22:13:31 IST" name="method" finished-at="2025-09-30T22:13:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="test()[pri:5, instance:testpkg.LogoutTest@7a8c8dcf]" started-at="2025-09-30T22:13:31 IST" name="test" finished-at="2025-09-30T22:13:31 IST" duration-ms="275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- testpkg.LogoutTest -->
+      <class name="testpkg.WishListTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.WishListTest@5dda768f]" started-at="2025-09-30T22:13:06 IST" name="method" finished-at="2025-09-30T22:13:06 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="WishlistFlow()[pri:0, instance:testpkg.WishListTest@5dda768f]" started-at="2025-09-30T22:13:06 IST" name="WishlistFlow" finished-at="2025-09-30T22:13:31 IST" duration-ms="24244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WishlistFlow -->
+      </class> <!-- testpkg.WishListTest -->
+      <class name="testpkg.CategorieSelectionTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.CategorieSelectionTest@fbd1f6]" started-at="2025-09-30T22:12:20 IST" name="method" finished-at="2025-09-30T22:12:20 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="clickCategoryAndBookImage()[pri:0, instance:testpkg.CategorieSelectionTest@fbd1f6]" started-at="2025-09-30T22:12:20 IST" name="clickCategoryAndBookImage" finished-at="2025-09-30T22:12:40 IST" duration-ms="19113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCategoryAndBookImage -->
+      </class> <!-- testpkg.CategorieSelectionTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
